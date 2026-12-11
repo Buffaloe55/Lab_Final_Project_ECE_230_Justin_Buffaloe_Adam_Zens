@@ -1,8 +1,8 @@
-#Check off Notes and Questions:
+##Check off Notes and Questions:
 
 Showcased how to run the board. what all switches do and what leds' light up. 
 
-#What we learned:
+##What we learned:
 From this lab we learned how to utilize every part we worked on this semester. We used full adders two's compliment, mux, D flip flops, along with lots of the logic we covered. 
 Using all these parts we were able to create a working circuit board for a timer and stopwatch. Some of the lab like the clock divider and seven segment display logic was given. We just had
 to write the rest of the logic and create the extra circuits to complete the project and wire them together. One thing I learned was how we were able to solve the problem a few different ways.
@@ -10,7 +10,7 @@ Like using a dmux to program one button to reset only one mode on the board or b
 
 
 
-#Questions asked. 
+##Questions asked. 
 
 **If we only had one button and only wanted to reset one mode instead of both how would we achieve this?**
 
